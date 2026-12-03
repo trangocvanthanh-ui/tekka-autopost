@@ -1,4 +1,5 @@
 {
+  "0f39c35ae8b5": {},
   "3987fc3aebd7": {
     "status": "missed"
   },
@@ -9,6 +10,7 @@
     "posted_at": "2026-11-26T17:24:20.325450+08:00",
     "status": "done"
   },
+  "69eb337feff3": {},
   "7cd74a7181ff": {
     "attempts": 3,
     "error": "FB: API access blocked. (code 200, subcode 5258005)",
@@ -21,6 +23,7 @@
     "posted_at": "2026-11-27T18:49:53.327387+08:00",
     "status": "done"
   },
+  "8932ce55d53c": {},
   "af303eb259b8": {
     "attempts": 3,
     "error": "FB: API access blocked. (code 200, subcode 5258005)",
@@ -44,5 +47,6 @@
     "attempts": 1,
     "posted_at": "2026-11-20T18:10:19.866431+08:00",
     "status": "done"
-  }
+  },
+  "f78413eacd08": {}
 }
