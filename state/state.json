@@ -29,7 +29,13 @@
     "posted_at": "2026-11-27T18:49:53.327387+08:00",
     "status": "done"
   },
-  "8932ce55d53c": {},
+  "8932ce55d53c": {
+    "FB_id": "1033917443096754",
+    "IG_id": "17935733061423734",
+    "attempts": 1,
+    "posted_at": "2026-12-05T06:49:24.884649+08:00",
+    "status": "done"
+  },
   "af303eb259b8": {
     "attempts": 3,
     "error": "FB: API access blocked. (code 200, subcode 5258005)",
